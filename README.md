@@ -84,7 +84,22 @@ Install the [latest version of Git](https://git-scm.com/book/en/v2/Getting-Start
 
 ## Pip Install
 
-	pip3.13 install NlpToolkit-NER
+In a terminal, install the distribution with the Python interpreter you plan to use.
+
+```sh
+python3.13 -m pip install NlpToolkit-NER
+```
+
+The distribution name is `NlpToolkit-NER`, but the Python package name is
+`NER`. A hyphen is not valid in an import statement. To check the installation
+and see which copy Python is using, run this in the same Python environment
+from outside the project directory.
+
+```python
+import NER
+
+print(NER.__file__)
+```
 
 ## Download Code
 
